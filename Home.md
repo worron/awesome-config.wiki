@@ -1,9 +1,5 @@
-[[/images/clear.png|align=center]]
+[[/images/red-1.png|align=center]]
 ---
-[[/images/desktop_widgets.png|align=center]]
+[[/images/blue-1.png|align=center]]
 ---
-[[/images/floating_widgets.png|align=center]]
----
-[[/images/alttab.png|align=center]]
----
-[[/images/hotkeys.png|align=center]]
+[[/images/orange-1.png|align=center]]
